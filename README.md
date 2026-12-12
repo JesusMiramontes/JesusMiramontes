@@ -7,7 +7,7 @@ loyalty, ticketing and retail platforms used by millions of customers.
 - **Day to day:** partner-facing REST APIs, batch/ETL pipelines, integrations, performance testing, security fixes
 - **Currently:** exploring AI-assisted development with Claude Code, with guardrails and tests, not vibes
 
-Most of my professional work lives in private client repositories. A couple of public projects:
+Most of my code lives in private repositories. A couple of public projects:
 
 | Project | What it is |
 |---|---|
