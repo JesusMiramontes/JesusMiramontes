@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Jesús 👋
 
-<!--
-**JesusMiramontes/JesusMiramontes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Java backend engineer with 8+ years building and maintaining services for
+loyalty, ticketing and retail platforms used by millions of customers.
 
-Here are some ideas to get you started:
+- **Stack:** Java 8→21, Spring Boot, AWS (Lambda, Glue, API Gateway, DynamoDB), Kafka, PostgreSQL, Python
+- **Day to day:** partner-facing REST APIs, batch/ETL pipelines, integrations, performance testing, security fixes
+- **Currently:** exploring AI-assisted development with Claude Code, with guardrails and tests, not vibes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my professional work lives in private client repositories. A couple of public projects:
+
+| Project | What it is |
+|---|---|
+| [katana](https://github.com/JesusMiramontes/katana) | A Claude Code DSA tutor for Java: hint limits enforced on disk, verdicts from JUnit, not the model |
+| [Heartbeatrr](https://github.com/JesusMiramontes/Heartbeatrr) | Spring Boot 3 / Java 21 service monitor with retries and Discord alerts |
+
+📫 [LinkedIn](https://www.linkedin.com/in/jesusmiramontes/) · Open to remote Senior Backend roles (Mexico / US)
